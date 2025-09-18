@@ -1,0 +1,115 @@
+/* General Container */
+.container {
+  max-width: 400px; /* Compact width */
+  width: 90%; /* Responsive width */
+  margin: 20px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form Heading */
+h2 {
+  text-align: center;
+  color: #333333;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* Input Group Styling */
+.max-500 {
+  width: 100%;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #555555;
+  font-size: 14px;
+  word-wrap: break-word; /* Wrap long text */
+}
+
+.form-control {
+  width: 100%;
+  box-sizing: border-box; /* Include padding and border in width */
+  padding: 8px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 4px rgba(76, 175, 80, 0.4);
+  outline: none;
+}
+
+/* Error Messages */
+.red {
+  margin-top: 4px;
+  color: #e53935;
+  font-size: 13px;
+}
+
+/* Highlight invalid input */
+input.ng-invalid.ng-touched {
+  border-color: #e53935;
+}
+
+/* Button Styles */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary {
+  background-color: #4caf50;
+  color: white;
+  margin-right: 20px;
+}
+
+.btn-primary:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.btn-primary:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+.btn-warning {
+  background-color: #fbc02d;
+  color: white;
+}
+
+.btn-warning:hover {
+  background-color: #f9a825;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .container {
+    width: 95%;
+    margin: 10px auto;
+    padding: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
